@@ -5,9 +5,9 @@ import cart from '../assets/cart.png'
 
 const Navbar = () => {
   return (
-    <div className="container w-full h-14 flex items-center justify-between px-6 py-2">
+    <div className=" h-14 flex items-center justify-between px-16 py-2">
       <img className="w-24" src={logo} alt="" />
-      <ul className='w-full flex items-center gap-5 justify-center   text-white '>
+      <ul className='flex items-center gap-5 justify-center text-white'>
         <li>Home</li>
         <li>About</li>
         <li>Features</li>
